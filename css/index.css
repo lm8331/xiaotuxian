@@ -1,0 +1,382 @@
+/* 写主页样式 */
+.entry{
+    width: 100%;
+    height: 500px;
+    background-color: #f5f5f5;
+}
+.entry .w {
+   
+    height: 100%;
+    display: flex;
+   
+   
+}
+.category{
+    width: 250px;
+    height: 500px;
+   
+
+background-color: rgba(0 ,0 ,0, 0.42);
+}
+
+.category  ul li  p a{
+    color: white;
+    font-size: 14px;
+}
+.category ul li p a :first-child{
+    font-size: 16px;
+    margin-right: 10px;
+}
+.category li{
+    width: 250px;
+    height: 50px;
+    padding: 14px 29px;
+     display: flex;
+     justify-content: space-between;
+  align-items: center;
+}
+.category ul :hover{
+    background-color: #00be9a;
+}
+.banner {
+    width: 100%;
+    height: 500px;
+    margin: auto;
+    overflow: hidden;
+    position: relative;
+}
+.bannername{
+    display: flex;
+    width: 600%;
+    height: 100%;
+    
+}
+.bannername img{
+    width: 100%;
+    height: 100%;
+   position: relative;
+}
+
+.bannername .boxleft{
+    position: absolute;
+    width: 35px;
+    height: 70px;
+    transition: .1s;
+    color:white;
+    top: 180px;
+    border-radius: 0 5px 5px 0;
+    font-size: 27px;
+    text-align: center;
+    line-height: 70px;
+}
+.bannername .boxleft:hover{
+background-color:#a1a1a1;
+}
+.bannername .boxright{
+    position: absolute;
+    width: 35px;
+    height: 70px;
+    transition: .1s;
+    color:#37695f;
+    right: 0;
+    top: 180px;
+    border-radius: 5px 0 0 5px;
+    font-size: 27px;
+    text-align: center;
+    line-height: 70px;
+}
+.bannername .boxright:hover{
+background-color:#a1a1a1;
+}.yuandian ul{
+    display: flex;
+    gap: 10px;
+    
+
+}
+.yuandian li{
+    width: 14px;
+    height: 14px;
+    border-radius: 100%;
+    background-color: #a1a1a1;
+    transition: .4s;
+ 
+
+}.yuandian li:hover{
+    background-color: #00be9a;
+}
+.yuandian{
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+    
+}
+.box-hd{
+    display: flex;
+    justify-content: space-between;
+    height: 112px;
+    align-items: center;
+    margin-left: 10px;
+    
+}.box-hd p{
+    font-size: 16px;
+    color: #a1a1a1;
+    margin-left: 30px;
+   
+}.box-hd a{
+    color: #a1a1a1;
+}
+.box-hd a i{
+    color: #a1a1a1;
+    margin-left: 10px;
+}
+.box-bd ul li{
+    height: 404px;
+    width: 304px;
+    background-color: #eef9f4;
+}
+.box-bd ul{
+    display: flex;
+    justify-content: space-between;
+}
+.box-bd ul li h3{
+    text-align: center;
+    margin-top: 15px;
+    font-size: 20px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    padding: 0 10px;
+}
+.box-bd ul li p{
+    font-size: 20 px;
+    color: #aa2113;
+    text-align: center;
+    margin-top: 18px;
+}
+.box-hh{
+    display: flex;
+    justify-content: space-between;
+    height: 112px;
+    align-items: center;
+    margin-left: 10px;
+    
+}.box-hh p{
+    font-size: 16px;
+    color: #a1a1a1;
+    margin-left: 30px;
+   
+}.box-hh a{
+    color: #a1a1a1;
+}
+.box-hh a i{
+    color: #a1a1a1;
+    margin-left: 10px;
+}
+.box-bb ul li {
+    height: 354px;
+    margin-bottom: 60px;
+   
+}
+
+.box-bb ul{
+    display: flex;
+    justify-content: space-between;
+}
+.box-bb ul li h3{
+    text-align: center;
+    margin-top: 15px;
+    font-size: 20px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    padding: 0 10px;
+}
+.box-bb ul li p{
+    font-size: 20 px;
+    color:#a1a1a1;
+    text-align: center;
+    margin-top: 18px;
+}
+.box-b2 ul{
+justify-content: space-between;
+display: flex;}
+
+
+.box-h2{
+    display: flex;
+    justify-content: space-between;
+    height: 112px;
+    align-items: center;
+    margin-left: 10px;
+    
+}.box-h2 p{
+    font-size: 16px;
+    color: #a1a1a1;
+    margin-left: 30px;
+   
+}.box-h2 a{
+    color: #a1a1a1;
+}
+.box-h2 a i{
+    color:white;
+    margin-left: 10px;
+   background-color: #a1a1a1;
+   cursor: pointer;
+   transition: .4s;
+    
+}
+.box-h2 a i:hover{
+    background-color: #00be9a;
+}
+.box-b2 li a img{
+    transition: 0.4s;
+}
+.box-b2 li a img:hover{
+    box-shadow:0 10px 20px rgba(0 ,0 ,0, 0.2) ;
+}
+/* 重新整理box-h3样式 */
+.box-h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px; /* 给固定高度，避免内容撑乱 */
+  padding: 0 10px; /* 加内边距，避免贴边 */
+  margin-bottom: 20px; /* 和下方内容分隔 */
+  
+}
+.box-h3 h2 {
+  font-size: 24px;
+  color: #333;
+  margin: 0; /* 清除默认margin */
+}
+.box-h3in {
+  display: flex;
+  gap: 40px;
+  align-items: center; /* 垂直居中，避免ul错位 */
+}
+.box-h3in ul {
+  display: flex; /* ul本身也要flex，否则li会垂直排列 */
+  margin: 0; /* 清除默认margin */
+  padding: 0; /* 清除默认padding */
+  list-style: none; /* 去掉圆点 */
+}
+.box-h3in ul li {
+  margin-left: 20px;
+  line-height: 1; /* 行高重置 */
+}
+.box-h3in ul li a {
+  
+  text-decoration: none; /* 去掉下划线 */
+  padding: 8px 12px; /* 加点击区域 */
+ transition: 0.4s;
+}
+.box-h3in ul li a:hover{
+    background-color: #00be9a;
+    color: white;
+}
+
+.box-h3 .right a{
+    color: #a1a1a1;
+}
+.box-b3{
+    display: flex;
+    justify-content: space-between;
+   
+}
+.box-b3 ul{
+    display: flex;
+    flex-wrap: wrap;
+   
+}
+.box-b3 li{
+    width: 242px;
+    height: 305px;
+    padding: 10px 21px 0;
+    transition: box-shadow .4s;
+    position: relative;
+    overflow: hidden;
+   
+}
+.box-b3 li:hover{
+border: #00be9a 1px solid;
+box-shadow: 0 10px 20px rgba(0 ,0 ,0, 0.2) ;;
+
+}
+  .box-b3 li a{
+    display: block;
+    width: 100%;
+    height: 100%;
+  } 
+  .box-b3 ul li .qqq{
+    color: #aa2113;
+    font-size: 20px;
+    padding-top: 20px;
+  }
+ 
+.box-b3 li .bar {
+  position: absolute;
+ width: 242px;
+ left: 0;
+ bottom: -80px;
+ 
+  background:#00be9a; /* 绿色背景 */
+  color: #fff; /* 白色文字 */
+  transition: bottom 0.3s ease; /* 平滑滑入动画 */
+}
+.box-b3 ul li .bar:hover{
+    bottom: 0px;
+}.box-h4{
+     display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px; /* 给固定高度，避免内容撑乱 */
+  padding: 0 10px; /* 加内边距，避免贴边 */
+  margin-bottom: 20px;
+}
+.box-h4 a {
+    color: #a1a1a1;
+}
+.box-h4 ul li{
+    height: 355px;
+    
+}
+.box-d4 ul{
+display: flex;
+gap: 12px;
+}
+.box-d4 ul li{
+    flex: 1;
+    height: 355px;
+    
+}
+.box-d4 .d4-12{
+   height: 67px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 15px;
+   font-size: 15px;
+   
+}
+.box-d4 .d4-1231 span{
+   display: inline-block;
+   
+}
+
+.box-d4 .d4-1231 i{
+    display: inline-block;
+    transition: 0.4s;
+   
+}
+.box-d4 .d4-1231 i:hover{
+    transform: scale(1.5);
+}
+.box-d4 .d4-1232 i{
+    display: inline-block;
+    transition: 0.4s;
+   
+}
+.box-d4 .d4-1232 i:hover{
+    transform: scale(1.5);
+}
+
