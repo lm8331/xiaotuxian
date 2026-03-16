@@ -57,7 +57,7 @@ background-color: rgba(0 ,0 ,0, 0.42);
    position: relative;
 }
 
-.bannername .boxleft{
+.bannername .prev{
     position: absolute;
     width: 35px;
     height: 70px;
@@ -69,10 +69,10 @@ background-color: rgba(0 ,0 ,0, 0.42);
     text-align: center;
     line-height: 70px;
 }
-.bannername .boxleft:hover{
+.bannername .prev:hover{
 background-color:#a1a1a1;
 }
-.bannername .boxright{
+.bannername .next{
     position: absolute;
     width: 35px;
     height: 70px;
@@ -85,7 +85,7 @@ background-color:#a1a1a1;
     text-align: center;
     line-height: 70px;
 }
-.bannername .boxright:hover{
+.bannername .next:hover{
 background-color:#a1a1a1;
 }.yuandian ul{
     display: flex;
@@ -98,11 +98,14 @@ background-color:#a1a1a1;
     height: 14px;
     border-radius: 100%;
     background-color: #a1a1a1;
+    cursor: pointer;
     transition: .4s;
  
 
-}.yuandian li:hover{
-    background-color: #00be9a;
+}.yuandian li.active{
+    background-color: #fff;
+    width: 18px;
+    height: 18px;
 }
 .yuandian{
     position: absolute;
